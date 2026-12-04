@@ -5,6 +5,13 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Lexend";
+  src: url("fonts/Lexend-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+
 :root {
   --brand: #3d66fc;
   --brand-soft: #eef2ff;
@@ -43,8 +50,7 @@ h2 { font-size: 22px; margin: 40px 0 12px; padding-top: 8px; border-top: 1px sol
 h1 + p { font-size: 18px; color: var(--muted); }
 
 a { color: var(--brand); }
-/* Only Lexend Regular is shipped and Chrome does not synthesize bold for it. */
-strong, th { font-weight: 600; -webkit-text-stroke: 0.35px currentColor; }
+strong, th { font-weight: 600; }
 ul, ol { padding-left: 22px; }
 li { margin: 6px 0; }
 
