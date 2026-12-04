@@ -8,7 +8,7 @@ Okta creates, updates and deactivates your people's Bidease accounts, so removin
 
 ## Prerequisites
 
-- [Single sign-on](sso.md) set up, with your **Bidease organization ID** entered on the application's **General** tab.
+- [Single sign-on](sso.md) set up, with your **Bidease SSO connection ID** entered on the application's **General** tab.
 - Okta Lifecycle Management in your Okta plan.
 - Nobody assigned to the Bidease application yet.
 
@@ -53,7 +53,7 @@ A provisioned person sees no data until your account manager adds them to your c
 
 | What you see | Cause | What to do |
 |---|---|---|
-| **Test API Credentials** fails | Wrong or expired token, or wrong organization ID | Check the organization ID on the **General** tab; ask for a new token |
+| **Test API Credentials** fails | Wrong or expired token, or wrong SSO connection ID | Check the SSO connection ID on the **General** tab; ask for a new token |
 | Okta: "Matching user not found", nobody created | **Create Users** is off | Turn it on under **To App** and retry the assignment |
 | Okta: the user already exists | That address already has a Bidease account | Contact your account manager (see "Known issues") |
 | Unassigned person still has a Bidease account | **Deactivate Users** is off | Turn it on, then unassign the person again |

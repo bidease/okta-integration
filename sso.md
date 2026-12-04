@@ -36,13 +36,13 @@ Not supported:
 ## Configuration steps
 
 1. In the Okta Admin Console go to **Applications** → **Applications** → **Browse App Catalog**, search for **Bidease** and click **Add Integration**.
-2. Leave **Bidease organization ID** empty for now; you receive it in step 5. Click **Done**.
+2. Leave **Bidease SSO connection ID** empty for now; you receive it in step 5. Click **Done**.
 3. On the **Sign On** tab copy the **Client ID** and **Client secret**.
 4. Send to Bidease:
    - your Okta domain, for example `https://example.okta.com`;
    - the client ID, in a normal message;
    - the client secret, through a one-time link only.
-5. Bidease links your domains to your Okta and replies with your **Bidease organization ID**. On the **General** tab click **Edit**, enter it, and **Save**. The dashboard tile and provisioning both use it. If you use provisioning, continue with the [provisioning guide](scim.md) before assigning anyone.
+5. Bidease links your domains to your Okta and replies with your **Bidease SSO connection ID**. On the **General** tab click **Edit**, enter it, and **Save**. The dashboard tile and provisioning both use it. If you use provisioning, continue with the [provisioning guide](scim.md) before assigning anyone.
 6. On the **Assignments** tab assign the group of people who should use Bidease. We recommend one group, for example `Bidease users`.
 
 Your account manager then adds these people to your company in Bidease with their roles. With provisioning, a person can be added once Okta has provisioned them; without it, after their first sign-in.
