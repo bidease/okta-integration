@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <link rel="icon" type="image/png" href="{{ '/assets/okta-logo-200.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/logo.svg' | relative_url }}" alt="Bidease" width="141" height="30"></a>
+      <nav>
+        <a href="{{ '/sso' | relative_url }}"{% if page.url contains 'sso' %} class="active"{% endif %}>Single sign-on</a>
+        <a href="{{ '/scim' | relative_url }}"{% if page.url contains 'scim' %} class="active"{% endif %}>Provisioning</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap content">
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; Bidease</span>
+      <a href="mailto:support@bidease.com">support@bidease.com</a>
+    </div>
+  </footer>
+</body>
+</html>
