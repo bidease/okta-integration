@@ -43,7 +43,8 @@ h2 { font-size: 22px; margin: 40px 0 12px; padding-top: 8px; border-top: 1px sol
 h1 + p { font-size: 18px; color: var(--muted); }
 
 a { color: var(--brand); }
-strong { font-weight: 600; }
+/* Only Lexend Regular is shipped and Chrome does not synthesize bold for it. */
+strong, th { font-weight: 600; -webkit-text-stroke: 0.35px currentColor; }
 ul, ol { padding-left: 22px; }
 li { margin: 6px 0; }
 
@@ -51,7 +52,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0
 
 table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 15px; }
 th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
-th { background: var(--page); font-weight: 600; }
+th { background: var(--page); }
 
 .site-footer { color: var(--muted); font-size: 14px; }
 .site-footer .wrap { display: flex; justify-content: space-between; padding-bottom: 32px; }
