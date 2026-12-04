@@ -10,7 +10,7 @@
 <body>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/logo.svg' | relative_url }}" alt="Bidease" width="141" height="30"></a>
+      <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/logo.svg' | relative_url }}" alt="Bidease" width="141" height="30"><span class="partner">for Okta</span></a>
       <nav>
         <a href="{{ '/sso' | relative_url }}"{% if page.url contains 'sso' %} class="active"{% endif %}>Single sign-on</a>
         <a href="{{ '/scim' | relative_url }}"{% if page.url contains 'scim' %} class="active"{% endif %}>Provisioning</a>
@@ -24,6 +24,9 @@
     <div class="wrap">
       <span>&copy; Bidease</span>
       <a href="mailto:support@bidease.com">support@bidease.com</a>
+    </div>
+    <div class="wrap trademark">
+      Okta is a trademark or registered trademark of Okta, Inc. All other brand names belong to their respective owners.
     </div>
   </footer>
 </body>
