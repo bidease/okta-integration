@@ -38,8 +38,8 @@ A provisioned person sees no data until your account manager adds them to your c
 
 1. Ask your account manager for a provisioning token. Bidease sends it through a one-time link. It is valid for up to a year; Bidease sends a new one before it expires and revokes it at your request.
 2. In the Bidease application in Okta open the **Provisioning** tab and click **Configure API Integration**.
-3. Check **Enable API integration**, paste the token into **API Token**, click **Test API Credentials**, then **Save**.
-4. Under **Provisioning** → **To App** click **Edit** and turn on **Create Users**, **Update User Attributes** and **Deactivate Users**. Leave **Sync Password** off. **Save**. Without **Deactivate Users**, unassigning a person in Okta does not remove their Bidease access.
+3. Check **Enable API integration**, paste the token into **API Token**, clear **Import Groups** (Bidease takes no groups), click **Test API Credentials**, then **Save**.
+4. Under **Provisioning** → **To App** click **Edit** and turn on **Create Users**, **Update User Attributes** and **Deactivate Users**. Clear **Set password when creating new users** and leave **Sync Password** off: Bidease keeps no passwords for your people. **Save**. Without **Deactivate Users**, unassigning a person in Okta does not remove their Bidease access.
 5. On the **Sign On** tab check that **Application username format** is **Email**.
 6. Assign one person first on the **Assignments** tab. Within a minute they appear in Bidease; tell your account manager, who checks the sign-in with them.
 7. Then assign your group. Okta provisions its members within a minute.
