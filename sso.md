@@ -11,7 +11,6 @@ Your people sign in to Bidease through your Okta, under your Okta's sign-in and 
 - An Okta administrator who can add applications.
 - Your Bidease account manager, or <support@bidease.com>, told that you want single sign-on, with every e-mail domain your people use (for example `example.com` and `example.co.uk`). Bidease links these domains to your Okta after confirming them with you in writing.
 - Each person's Okta username is their e-mail address on one of those domains (Okta's default).
-- A way to share a secret once, such as a one-time link from your password manager. Never send a secret by e-mail or chat.
 
 ## Supported features
 
@@ -42,8 +41,8 @@ If **Bidease** is not in your Okta's app catalog yet, follow [setup before the c
 3. On the **Sign On** tab copy the **Client ID** and **Client secret**.
 4. Send to Bidease:
    - your Okta domain, for example `https://example.okta.com`;
-   - the client ID, in a normal message;
-   - the client secret, through a one-time link only.
+   - the client ID;
+   - the client secret privately, since it is a secret.
 5. Bidease links your domains to your Okta and replies with your **Bidease SSO connection ID**. On the **General** tab click **Edit**, enter it, and **Save**. The dashboard tile and provisioning both use it. If you use provisioning, continue with the [provisioning guide](scim.md) before assigning anyone.
 6. On the **Assignments** tab assign the group of people who should use Bidease. We recommend one group, for example `Bidease users`.
 

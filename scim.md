@@ -38,7 +38,7 @@ A provisioned person sees no data until your account manager adds them to your c
 
 If you set up Bidease [before the catalog listing](custom-app.md), provisioning is configured there.
 
-1. Ask your account manager for a provisioning token. Bidease sends it through a one-time link. It is valid for up to a year; Bidease sends a new one before it expires and revokes it at your request.
+1. Ask your account manager for a provisioning token. It is a secret: keep it out of shared channels. It is valid for up to a year; Bidease sends a new one before it expires and revokes it at your request.
 2. In the Bidease application in Okta open the **Provisioning** tab and click **Configure API Integration**.
 3. Check **Enable API integration**, paste the token into **API Token**, clear **Import Groups** (Bidease takes no groups), click **Test API Credentials**, then **Save**.
 4. Under **Provisioning** → **To App** click **Edit** and turn on **Create Users**, **Update User Attributes** and **Deactivate Users**. Clear **Set password when creating new users** and leave **Sync Password** off: Bidease keeps no passwords for your people. **Save**. Without **Deactivate Users**, unassigning a person in Okta does not remove their Bidease access.

@@ -24,8 +24,8 @@ The same as for [single sign-on](sso.md#prerequisites) and [provisioning](scim.m
 3. **Save**, then copy the **Client ID** and **Client secret** from the **General** tab.
 4. Send to Bidease:
    - your Okta domain, for example `https://example.okta.com`;
-   - the client ID, in a normal message;
-   - the client secret, through a one-time link only.
+   - the client ID;
+   - the client secret privately, since it is a secret.
 5. Bidease links your domains to your Okta and replies with your **Bidease SSO connection ID**.
 6. On the **General** tab click **Edit** under **General Settings** and set:
    - **Login initiated by**: **Either Okta or App**;
@@ -39,7 +39,7 @@ The same as for [single sign-on](sso.md#prerequisites) and [provisioning](scim.m
 
 An OIDC application created this way cannot carry provisioning, so provisioning runs in a second application that your people do not see.
 
-1. Ask your account manager for a provisioning token. Bidease sends it through a one-time link.
+1. Ask your account manager for a provisioning token. It is a secret: keep it out of shared channels.
 2. In **Browse App Catalog** search for **SCIM 2.0 Test App (OAuth Bearer Token)** and click **Add Integration**. Name it `Bidease provisioning`, check **Do not display application icon to users** and **Do not display application icon in the Okta Mobile App**, click **Next** and **Done**.
 3. On the **Provisioning** tab click **Configure API Integration**, check **Enable API integration** and fill in:
    - **SCIM 2.0 Base Url**: `https://auth.bidease.com/scim/v2/<Bidease SSO connection ID>`;
