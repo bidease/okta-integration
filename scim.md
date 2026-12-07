@@ -36,6 +36,8 @@ A provisioned person sees no data until your account manager adds them to your c
 
 ## Configuration steps
 
+If you set up Bidease [before the catalog listing](custom-app.md), provisioning is configured there.
+
 1. Ask your account manager for a provisioning token. Bidease sends it through a one-time link. It is valid for up to a year; Bidease sends a new one before it expires and revokes it at your request.
 2. In the Bidease application in Okta open the **Provisioning** tab and click **Configure API Integration**.
 3. Check **Enable API integration**, paste the token into **API Token**, clear **Import Groups** (Bidease takes no groups), click **Test API Credentials**, then **Save**.

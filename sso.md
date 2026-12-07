@@ -35,6 +35,8 @@ Not supported:
 
 ## Configuration steps
 
+If **Bidease** is not in your Okta's app catalog yet, follow [setup before the catalog listing](custom-app.md) instead.
+
 1. In the Okta Admin Console go to **Applications** → **Applications** → **Browse App Catalog**, search for **Bidease** and click **Add Integration**.
 2. Leave **Bidease SSO connection ID** empty for now; you receive it in step 5. Click **Done**.
 3. On the **Sign On** tab copy the **Client ID** and **Client secret**.
